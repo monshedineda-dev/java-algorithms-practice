@@ -4,7 +4,7 @@ Java implementations of sorting algorithms with file-based input validation (`1`
 
 ## Files
 - `BubbleSort.java` — Bubble Sort with early termination ($O(n^2)$ worst/average, $O(n)$ best)
-- `SelectionSort.java` — Selection Sort ($O(n^2)$)
+- `SelectionSort.java` — Selection Sort ( $O(n^2)$ )
 - `.gitignore` — Excludes local `.txt` data/log files and IDE build artifacts
 
 ## Usage
